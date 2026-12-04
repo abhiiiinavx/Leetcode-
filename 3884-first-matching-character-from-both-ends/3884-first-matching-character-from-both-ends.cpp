@@ -1,11 +1,14 @@
 class Solution {
 public:
-    int firstMatchingIndex(string s) {
-        int n = s.size();
+    int firstMatchingIndex(const string& s) {
+        int i = 0, j = s.size() - 1;
 
-        for (int i = 0; i < (n + 1) / 2; i++) {
-            if (s[i] == s[n - i - 1])
+        while (i <= j) {
+            if (s[i] == s[j])
                 return i;
+
+            i++;
+            j--;
         }
 
         return -1;
