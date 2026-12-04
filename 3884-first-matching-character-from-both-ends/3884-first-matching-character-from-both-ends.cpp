@@ -1,11 +1,17 @@
 class Solution {
 public:
     int firstMatchingIndex(const string& s) {
-        int n = s.size();
-        for (int i = 0; i < n / 2; ++i)
-            if (s[i] == s[n - 1 - i])
-                return i;
+        const char* l = s.data();
+        const char* r = l + s.size() - 1;
+        const char* start = l;
 
-        return n & 1 ? n / 2 : -1;
+        while (l < r) {
+            if (*l == *r)
+                return l - start;
+            ++l;
+            --r;
+        }
+
+        return l == r ? l - start : -1;
     }
 };
