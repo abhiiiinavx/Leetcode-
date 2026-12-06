@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/abhiiiinavx/Leetcode-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/abhiiiinavx/Leetcode-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/abhiiiinavx/Leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhiiiinavx/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/abhiiiinavx/Leetcode-/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/abhiiiinavx/Leetcode-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/abhiiiinavx/Leetcode-/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/abhiiiinavx/Leetcode-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhiiiinavx/Leetcode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhiiiinavx/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhiiiinavx/Leetcode-/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/abhiiiinavx/Leetcode-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhiiiinavx/Leetcode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/abhiiiinavx/Leetcode-/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhiiiinavx/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/abhiiiinavx/Leetcode-/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -312,4 +315,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhiiiinavx/Leetcode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhiiiinavx/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhiiiinavx/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhiiiinavx/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
